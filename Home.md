@@ -39,18 +39,23 @@ suite.add("TemplatingBenchmarks#mustache(1)", function () {
 
 Templating engines under evaluation:
 
-- Mustache
-- Handlebars
-- Dust
-- Hogan
-- Micro
-- Lodash
-- doT
+- [Mustache][]
+- [Handlebars][]
+- [Dust][]
+- [Hogan][]
+- [Lodash][]
+- [doT][]
 
 Because the output type of each templating engine is `CSV`, one engine not driven by templates has been included to provide a domain-specific comparison point: [node-csv][]. Its results will be integrated into the rest so that seamless comparison is possible. This should serve as an interesting heuristic: **can a general-purpose template's performance hope to compete with a domain-specific generator**?
 
 Results are made available on [the project homepage][home].
 
 [benchmark]: http://benchmarkjs.com/
+[doT]: http://olado.github.io/doT/index.html
+[Dust]: http://www.dustjs.com/
+[Handlebars]: http://handlebarsjs.com/
+[Hogan]: http://twitter.github.io/hogan.js/
 [home]: http://johnbatte.me/node-template-benchmarks
+[Lodash]: https://lodash.com/docs#template
+[Mustache]: https://mustache.github.io/
 [node-csv]: https://github.com/wdavidw/node-csv
