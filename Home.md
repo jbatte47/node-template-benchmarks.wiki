@@ -22,8 +22,8 @@ Each "size" represents a `Trial` object that runs the specified engine with the 
 
 ```js
 var xs = factory.extraSmall();
-suite.add(xs.name("mustache"), xs.method("mustache"));
-suite.add(xs.name("handlebars"), xs.method("handlebars"));
+suite.add(xs.name("mustache"), xs.method("mustache"))
+  .add(xs.name("handlebars"), xs.method("handlebars"));
 //etc
 ```
 
@@ -32,8 +32,7 @@ This is the equivalent of running:
 ```js
 suite.add("TemplatingBenchmarks#mustache(1)", function () {
   // execute 'mustache' test w/ 1 record
-});
-suite.add("TemplatingBenchmarks#handlebars(1)", function () {
+}).add("TemplatingBenchmarks#handlebars(1)", function () {
   // execute 'handlebars' test w/ 1 record
 });
 ```
