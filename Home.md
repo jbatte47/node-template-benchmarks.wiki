@@ -18,4 +18,16 @@ The `add` function takes a label and a function to execute. Because of this, the
 - `large` (1,000 records)
 - `extraLarge` (10,000 records)
 
+Each "size" represents a `Trial` object that runs the specified engine with the indicated number of records to generate the resulting output data. For instance:
+
+```js
+var xs = factory.extraSmall();
+suite.add(xs.name, xs.method("mustache"));
+suite.add(xs.name, xs.method("handlebars"));
+//etc
+```
+
+This results in a table of results that can be viewed on [the project homepage][home].
+
 [benchmark]: http://benchmarkjs.com/
+[home]: http://johnbatte.me/node-template-benchmarks
