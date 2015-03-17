@@ -10,7 +10,7 @@ suite.add('RegExp#test', function() {
 });
 ```
 
-The `add` function takes a label and a function to execute. Because of this, the `Trial` object has a name and a method. The `TrialFactory` creates sets of `Trial` objects in t-shirt sizes:
+The `add` function takes a label and a function to execute. Because of this, the `Trial` object has a name and a method. The `TrialFactory` object creates sets of `Trial` objects in t-shirt sizes:
 
 - `extraSmall` (1 record)
 - `small` (10 records)
