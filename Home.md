@@ -7,7 +7,7 @@ Consider the following benchmark code:
 ```js
 suite.add('RegExp#test', function() {
   /o/.test('Hello World!');
-})
+});
 ```
 
 Add takes a label and a function to execute. Because of this, the Trial object has a name and a method. The TrialFactory creates Trials in t-shirt sizes:
