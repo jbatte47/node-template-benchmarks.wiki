@@ -37,7 +37,20 @@ suite.add("TemplatingBenchmarks#mustache(1)", function () {
 });
 ```
 
-This results in a table of results that can be viewed on [the project homepage][home].
+Engines currently being evaluated:
+
+- Mustache
+- Handlebars
+- Dust
+- Hogan
+- Micro
+- Lodash
+- doT
+
+Because the output type of each template is `CSV`, one engine not driven by templates has been included to provide a domain-specific comparison point: [node-csv][]. Its results will be integrated into the rest so that seamless comparison is possible. This should serve as an interesting heuristic: **can a general-purpose template's performance hope to compete with a domain-specific generator**?
+
+Results are made available on [the project homepage][home].
 
 [benchmark]: http://benchmarkjs.com/
 [home]: http://johnbatte.me/node-template-benchmarks
+[node-csv]: https://github.com/wdavidw/node-csv
