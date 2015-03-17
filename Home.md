@@ -27,6 +27,17 @@ suite.add(xs.name("handlebars"), xs.method("handlebars"));
 //etc
 ```
 
+This is the equivalent of running:
+
+```js
+suite.add("TemplatingBenchmarks#mustache(1)", function () {
+  // execute 'mustache' test w/ 1 record
+});
+suite.add("TemplatingBenchmarks#handlebars(1)", function () {
+  // execute 'handlebars' test w/ 1 record
+});
+```
+
 This results in a table of results that can be viewed on [the project homepage][home].
 
 [benchmark]: http://benchmarkjs.com/
