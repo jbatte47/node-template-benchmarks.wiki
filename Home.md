@@ -37,7 +37,7 @@ suite.add("TemplatingBenchmarks#mustache(1)", function () {
 });
 ```
 
-Engines currently being evaluated:
+Engines under evaluation:
 
 - Mustache
 - Handlebars
