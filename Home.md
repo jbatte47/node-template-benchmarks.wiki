@@ -30,9 +30,9 @@ suite.add(xs.name("mustache"), xs.method("mustache"))
 This is the equivalent of running:
 
 ```js
-suite.add("TemplatingBenchmarks#mustache(1)", function () {
+suite.add("TemplatingBenchmarks#mustache(XS)", function () {
   // execute 'mustache' test w/ 1 record
-}).add("TemplatingBenchmarks#handlebars(1)", function () {
+}).add("TemplatingBenchmarks#handlebars(XS)", function () {
   // execute 'handlebars' test w/ 1 record
 });
 ```
